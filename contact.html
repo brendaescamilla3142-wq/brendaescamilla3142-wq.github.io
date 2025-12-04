@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href= "css/styles.css" >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+</head>
+
+
+
+<nav class="navbar">
+    <a href="index.html"> <img src="imgs/logo.png" alt="Logo" class="logo"></a>
+    
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+    <ul class="nav-links">
+        <li><a href="#"> Services</a>
+        <ul class="dropdown">
+            <li><a href="lash.html">Lash Extensions</a></li>
+            <li><a href="nails.html">Nail Services</a></li>
+            <li><a href="hair.html">Hair Services</a></li>
+        </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html"> About</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h1>Contact Page</h1>
+
+<body>
+    <div class="container">
+        <form id="contact-form">
+ 
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+ 
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+ 
+        <label for="message">Message(pleas include date and service if booking a appointment):</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+ 
+        <button type="submit">Submit</button>
+        <p id="form-message"></p>
+        </form>
+    </div>
+</body>
+</main>
+
+
+
+<footer>
+    <img src="imgs/logo.png" alt="Bella Bloom Beauty Bar Logo" class="logo-footer">
+    <p> Phone: (704)123-4567</p>
+    <p> Email: username@gmail.com</p>
+ </footer>
+
+</body>
+</html>
